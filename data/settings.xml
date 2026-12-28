@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+  <locale lang="pt-br"/>
+  <options hw="ch341a" verify="1" skipff="0" sendab="1" mw_speed="32Khz" spi_speed="1_5Mhz" arduino_baudrate="921600"/>
+  <updates auto="1" repo="sistemasistec/AssProgrammer"/>
+</settings>

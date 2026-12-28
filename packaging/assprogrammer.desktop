@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AssProgrammer
+GenericName=EEPROM & SPI Flash Programmer
+GenericName[pt_BR]=Gravador de EEPROM e BIOS SPI Flash
+Comment=Native Linux port of AsProgrammer/AssProgrammer: program SPI (25xx/45xx/95xx/KB9012 3-byte & 4-byte up to 256 MB), I2C (24Cxx) and Microwire (93Cxx) via CH341A, CH347, USBasp, AVRISP and FT232H
+Comment[pt_BR]=Recompilação nativa Linux do AssProgrammer original: leitura, gravação, apagamento e verificação de chips SPI BIOS (até 256 MB / 4-byte), I2C e Microwire via CH341A
+Exec=/usr/local/bin/assprogrammer
+Icon=assprogrammer
+Terminal=false
+Categories=Development;Electronics;Utility;
+Keywords=CH341A;CH347;EEPROM;BIOS;SPI;I2C;Microwire;Flash;W25Q128;W25Q256;AssProgrammer;AsProgrammer;
+StartupNotify=true
+StartupWMClass=AssProgrammer
